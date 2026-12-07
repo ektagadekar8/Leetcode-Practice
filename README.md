@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0040-combination-sum-ii) |
 | [0066-plus-one](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0414-third-maximum-number](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0414-third-maximum-number) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0040-combination-sum-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
