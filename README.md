@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0414-third-maximum-number](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0414-third-maximum-number) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
 | [0455-assign-cookies](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0455-assign-cookies) |
 ## Greedy
 |  |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
 ## Manacher
 |  |
 | ------- |
@@ -232,4 +235,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
