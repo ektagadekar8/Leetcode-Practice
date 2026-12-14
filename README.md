@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0046-permutations) |
 | [0066-plus-one](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0414-third-maximum-number](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0414-third-maximum-number) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/ektagadekar8/Leetcode-Practice/tree/master/0046-permutations) |
 ## Bracket Sequences
 |  |
 | ------- |
